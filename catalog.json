@@ -51,14 +51,174 @@
  ],
  "wallpapers": [
   {
+   "id": "dunes-055",
+   "category": "dunes",
+   "title_ar": "نار",
+   "title_en": "EMBER",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/dunes-055.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/dunes-055.jpg",
+   "new": true,
+   "featured": true
+  },
+  {
+   "id": "dark-055",
+   "category": "dark",
+   "title_ar": "غروب",
+   "title_en": "SUNSET",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/dark-055.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/dark-055.jpg",
+   "new": true,
+   "featured": true
+  },
+  {
+   "id": "gradient-056",
+   "category": "gradient",
+   "title_ar": "رمل",
+   "title_en": "SAND",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/gradient-056.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/gradient-056.jpg",
+   "new": true,
+   "featured": true
+  },
+  {
+   "id": "space-055",
+   "category": "space",
+   "title_ar": "ذهب",
+   "title_en": "GOLD",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/space-055.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/space-055.jpg",
+   "new": true,
+   "featured": true
+  },
+  {
+   "id": "dunes-056",
+   "category": "dunes",
+   "title_ar": "ورد",
+   "title_en": "ROSE",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/dunes-056.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/dunes-056.jpg",
+   "new": true,
+   "featured": true
+  },
+  {
+   "id": "minimal-056",
+   "category": "minimal",
+   "title_ar": "ورد",
+   "title_en": "ROSE",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/minimal-056.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/minimal-056.jpg",
+   "new": true,
+   "featured": true
+  },
+  {
+   "id": "abstract-055",
+   "category": "abstract",
+   "title_ar": "فجر",
+   "title_en": "DAWN",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/abstract-055.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/abstract-055.jpg",
+   "new": true,
+   "featured": false
+  },
+  {
+   "id": "space-056",
+   "category": "space",
+   "title_ar": "ليل",
+   "title_en": "MIDNIGHT",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/space-056.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/space-056.jpg",
+   "new": true,
+   "featured": false
+  },
+  {
+   "id": "minimal-055",
+   "category": "minimal",
+   "title_ar": "نار",
+   "title_en": "EMBER",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/minimal-055.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/minimal-055.jpg",
+   "new": true,
+   "featured": false
+  },
+  {
+   "id": "dark-056",
+   "category": "dark",
+   "title_ar": "محيط",
+   "title_en": "OCEAN",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/dark-056.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/dark-056.jpg",
+   "new": true,
+   "featured": false
+  },
+  {
+   "id": "arabesque-055",
+   "category": "arabesque",
+   "title_ar": "ورد",
+   "title_en": "ROSE",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/arabesque-055.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/arabesque-055.jpg",
+   "new": true,
+   "featured": false
+  },
+  {
+   "id": "calligraphy-056",
+   "category": "calligraphy",
+   "title_ar": "كن جميلاً",
+   "title_en": "BE BEAUTIFUL",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/calligraphy-056.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/calligraphy-056.jpg",
+   "new": true,
+   "featured": false
+  },
+  {
+   "id": "calligraphy-055",
+   "category": "calligraphy",
+   "title_ar": "حكمة",
+   "title_en": "WISDOM",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/calligraphy-055.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/calligraphy-055.jpg",
+   "new": true,
+   "featured": false
+  },
+  {
+   "id": "abstract-056",
+   "category": "abstract",
+   "title_ar": "زمرد",
+   "title_en": "EMERALD",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/abstract-056.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/abstract-056.jpg",
+   "new": true,
+   "featured": false
+  },
+  {
+   "id": "gradient-055",
+   "category": "gradient",
+   "title_ar": "نيون",
+   "title_en": "NEON",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/gradient-055.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/gradient-055.jpg",
+   "new": true,
+   "featured": false
+  },
+  {
+   "id": "arabesque-056",
+   "category": "arabesque",
+   "title_ar": "ليل",
+   "title_en": "MIDNIGHT",
+   "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/arabesque-056.jpg",
+   "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/arabesque-056.jpg",
+   "new": true,
+   "featured": false
+  },
+  {
    "id": "dark-054",
    "category": "dark",
    "title_ar": "ليل",
    "title_en": "MIDNIGHT",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/dark-054.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/dark-054.jpg",
-   "new": true,
-   "featured": true
+   "new": false,
+   "featured": false
   },
   {
    "id": "dunes-053",
@@ -67,8 +227,8 @@
    "title_en": "SAND",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/dunes-053.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/dunes-053.jpg",
-   "new": true,
-   "featured": true
+   "new": false,
+   "featured": false
   },
   {
    "id": "calligraphy-054",
@@ -77,8 +237,8 @@
    "title_en": "HOMELAND",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/calligraphy-054.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/calligraphy-054.jpg",
-   "new": true,
-   "featured": true
+   "new": false,
+   "featured": false
   },
   {
    "id": "dark-053",
@@ -87,8 +247,8 @@
    "title_en": "SUNSET",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/dark-053.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/dark-053.jpg",
-   "new": true,
-   "featured": true
+   "new": false,
+   "featured": false
   },
   {
    "id": "gradient-054",
@@ -97,8 +257,8 @@
    "title_en": "LAVENDER",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/gradient-054.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/gradient-054.jpg",
-   "new": true,
-   "featured": true
+   "new": false,
+   "featured": false
   },
   {
    "id": "arabesque-054",
@@ -107,8 +267,8 @@
    "title_en": "EMERALD",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/arabesque-054.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/arabesque-054.jpg",
-   "new": true,
-   "featured": true
+   "new": false,
+   "featured": false
   },
   {
    "id": "abstract-054",
@@ -117,7 +277,7 @@
    "title_en": "OCEAN",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/abstract-054.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/abstract-054.jpg",
-   "new": true,
+   "new": false,
    "featured": false
   },
   {
@@ -127,7 +287,7 @@
    "title_en": "SAND",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/dunes-054.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/dunes-054.jpg",
-   "new": true,
+   "new": false,
    "featured": false
   },
   {
@@ -137,7 +297,7 @@
    "title_en": "SAND",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/space-054.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/space-054.jpg",
-   "new": true,
+   "new": false,
    "featured": false
   },
   {
@@ -147,7 +307,7 @@
    "title_en": "EMBER",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/minimal-053.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/minimal-053.jpg",
-   "new": true,
+   "new": false,
    "featured": false
   },
   {
@@ -157,7 +317,7 @@
    "title_en": "SUNSET",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/gradient-053.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/gradient-053.jpg",
-   "new": true,
+   "new": false,
    "featured": false
   },
   {
@@ -167,7 +327,7 @@
    "title_en": "NEON",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/minimal-054.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/minimal-054.jpg",
-   "new": true,
+   "new": false,
    "featured": false
   },
   {
@@ -177,7 +337,7 @@
    "title_en": "EMBER",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/arabesque-053.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/arabesque-053.jpg",
-   "new": true,
+   "new": false,
    "featured": false
   },
   {
@@ -187,7 +347,7 @@
    "title_en": "EMERALD",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/abstract-053.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/abstract-053.jpg",
-   "new": true,
+   "new": false,
    "featured": false
   },
   {
@@ -197,7 +357,7 @@
    "title_en": "MINT",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/space-053.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/space-053.jpg",
-   "new": true,
+   "new": false,
    "featured": false
   },
   {
@@ -207,7 +367,7 @@
    "title_en": "GRATITUDE",
    "thumb": "https://mahmoudelsharkawi.github.io/oady-walls/thumb/calligraphy-053.jpg",
    "full": "https://mahmoudelsharkawi.github.io/oady-walls/full/calligraphy-053.jpg",
-   "new": true,
+   "new": false,
    "featured": false
   },
   {
@@ -4371,5 +4531,5 @@
    "featured": false
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-28"
 }
